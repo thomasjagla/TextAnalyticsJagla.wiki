@@ -23,4 +23,5 @@ Beinhaltete Dateien:
 * neutralIndependentOpinions.txt
 * negativeIndependentOpinions.txt
 
-Hauptbestandteil: OpinionEvaluator.java, ein Annotator, der als Input einen zu evaluierenden Text(JCas-Document-Text) und drei Dateien mit Schlüsselwörtern zur Evaluation erhält. Die drei Dateien erhalten Schlüsselwörter mit positiven, neutralen und negativen Wörtern, bzw. Zeichenketten mit ihrer zugehörigen Gewichtung.
+Hauptbestandteil: 
+OpinionEvaluator.java, ein Annotator, der als Input einen zu evaluierenden Text(JCas-Document-Text) und drei Dateien mit Schlüsselwörtern zur Evaluation erhält. Die drei Dateien erhalten Schlüsselwörter mit positiven, neutralen und negativen Wörtern, bzw. Zeichenketten mit ihrer zugehörigen Gewichtung.
