@@ -40,6 +40,9 @@ Anhand von Trainingsdaten wurden markante positive, neutrale und negative Schlü
 ### Ergebnisse:
 
 Baseline(Zufällige Zuordnung): 33,3% Trefferwarscheinlichkeit
+
 Evaluation der Trainingsdaten selber: 74,6% Korrekt evaluiert
+
 Evaluation der Überprüfungsdaten: 57,9% Korrekt evaluiert
+
 GermanPolarityClues Star1+2 vs. Star4+5(Allgemeines Sentiment auf Deutsch): 76,1% Korrekt evaluiert
