@@ -30,3 +30,16 @@ OpinionEvaluator.java, ein Annotator, der als Input einen zu evaluierenden Text(
 
 ### Funktionsweise:
 
+Anhand von Trainingsdaten wurden markante positive, neutrale und negative Schlüsselwörter/Teilwörter und Zeichneketten herausgesucht. Diesen wurde nach alleinstehendem Aussagewert eine Gewichtung zugeordnet. Der Annotator benutzt diese Listen um mithilfe eines Punktesystems die Tendenz zu bestimmen. Dazu prüft dieser, ob die Teilzeichenketten in dem zu überprüfenden Text vorkommen.
+
+### Datensätze:
+
+300 zufällig gewählte unabhängige Bewertungen zum Training(je 100 pro Tendenz), bzw. zur Erstellung der Listen.
+150 zufällig gewählte unabhängige und Trainingsdaten-unabhängige Bewertungen zur Überprüfung.
+
+### Ergebnisse:
+
+Baseline(Zufällige Zuordnung): 33,3% Trefferwarscheinlichkeit
+Evaluation der Trainingsdaten selber: 74,6% Korrekt evaluiert
+Evaluation der Überprüfungsdaten: 57,9% Korrekt evaluiert
+GermanPolarityClues Star1+2 vs. Star4+5(Allgemeines Sentiment auf Deutsch): 76,1% Korrekt evaluiert
