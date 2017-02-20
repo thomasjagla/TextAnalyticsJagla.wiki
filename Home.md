@@ -35,6 +35,7 @@ Anhand von Trainingsdaten wurden markante positive, neutrale und negative Schlü
 ### Datensätze:
 
 300 zufällig gewählte unabhängige Bewertungen zum Training(je 100 pro Tendenz), bzw. zur Erstellung der Listen.
+
 150 zufällig gewählte unabhängige und Trainingsdaten-unabhängige Bewertungen zur Überprüfung.
 
 ### Ergebnisse:
