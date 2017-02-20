@@ -47,3 +47,14 @@ Evaluation der Trainingsdaten selber: 74,6% Korrekt evaluiert
 Evaluation der Überprüfungsdaten: 57,9% Korrekt evaluiert
 
 GermanPolarityClues Star1+2 vs. Star4+5(Allgemeines Sentiment auf Deutsch): 76,1% Korrekt evaluiert
+
+### Auswertung:
+
+Das Ergebniss hat eine deutlich höhere Trefferwarscheinlichkeit als die Baseline, ist aber durch der geringen Anzahl der Trainingsdaten noch etwas schlechter als die Durchschnitts-Trefferwarscheinlichkeit von GermanPolarityClues Star1+2 vs. Star4+5, die >10.000 Trainingsdaten benutzten.
+
+### Sonstiges:
+
+Die Anzahl der Trainings- und Übungsdaten ist so niedrig, da keine öffentlich verfügbaren Datensätze in diesem Bereich auffindbar waren und diese so selber herausgesucht werden mussten.
+
+### Quellen:
+http://hnk.ffzg.hr/bibl/lrec2010/pdf/91_Paper.pdf
